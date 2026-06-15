@@ -1,0 +1,151 @@
+header{
+    background-color: black;
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    
+} 
+
+/*navigation*/
+nav a {
+    
+    margin-left: 15px;
+    color: white;
+    font-family: sans-serif;
+}
+
+/* text over the image*/
+.text {
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    color: white;
+    text-shadow: 2px 2px 8px black;
+    max-width: 600px;
+}
+
+.text h2 {
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.text h1 {
+    font-size: 55px;
+    margin: 10px 0;
+    text-align: left;
+}
+
+.text p {
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+
+/* Help to adjust in all type of screen*/
+.hero-image{
+    width:100%;
+    height:100vh;
+    object-fit:cover;
+    display:block;
+}
+
+/* About section */
+.about{
+    text-align: center;
+    color: white;
+    padding: 30px;
+    background: linear-gradient(
+        to bottom,
+        #0d0d0d,
+        #1a1a1a
+    );
+}
+
+/* All bikes */
+.hunter{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 20px;
+    background-image: url("bikes/bg2.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Bikes */
+.bike-card{
+    width: 300px;
+    text-align: center;
+    background: rgba(0,0,0,0.8);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.bike-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.bike-card h2{
+    color: white;
+    margin-top: 15px;
+    font-family: sans-serif;
+}
+
+.bike-card p{
+    color: #ff3b3b;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* bike name and prise*/
+
+.bike-info{
+    text-align: center;
+    color: white;
+}
+
+.bike-info h2{
+    margin-top: 15px;
+    font-size: 32px;
+    font-family: sans-serif;
+}
+
+.bike-info p{
+    font-size: 22px;
+    color: #c8102e;
+    font-weight: bold;
+}
+
+/* Contact */
+.contact{
+    text-align: center;
+    background-color: #111;
+    color: white;
+    padding: 50px 20px;
+}
+
+.contact h2{
+    font-size: 35px;
+    margin-bottom: 20px;
+    color: #ff3b3b;
+}
+
+.contact p{
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+
+/*footer*/
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 16px;
+}

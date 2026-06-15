@@ -1,0 +1,65 @@
+body{
+    margin:0;
+    background:#111;
+}
+
+header{
+    background:black;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:15px;
+    font-family:sans-serif;
+}
+
+.title{
+    background:#1d1a1a;
+    color:white;
+    text-align:center;
+    font-family:sans-serif;
+}
+
+.title h1{
+    margin:0;
+    padding:20px;
+}
+
+.explore-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:0;
+}
+
+.explore-card{
+    background:#222;
+}
+
+.explore-card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    display:block;
+}
+
+.explore-card h3{
+    color:white;
+    text-align:center;
+    margin:0;
+    padding:15px;
+    font-family:sans-serif;
+    background:#222;
+}
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:15px;
+    font-family:sans-serif;
+}
